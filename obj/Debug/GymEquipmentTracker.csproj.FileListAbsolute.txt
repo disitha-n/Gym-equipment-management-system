@@ -1,0 +1,15 @@
+C:\Users\ASUS\source\repos\GymEquipmentTracker\GymEquipmentTracker\bin\Debug\GymEquipmentTracker.exe.config
+C:\Users\ASUS\source\repos\GymEquipmentTracker\GymEquipmentTracker\bin\Debug\GymEquipmentTracker.exe
+C:\Users\ASUS\source\repos\GymEquipmentTracker\GymEquipmentTracker\bin\Debug\GymEquipmentTracker.pdb
+C:\Users\ASUS\source\repos\GymEquipmentTracker\GymEquipmentTracker\obj\Debug\GymEquipmentTracker.csproj.AssemblyReference.cache
+C:\Users\ASUS\source\repos\GymEquipmentTracker\GymEquipmentTracker\obj\Debug\GymEquipmentTracker.Properties.Resources.resources
+C:\Users\ASUS\source\repos\GymEquipmentTracker\GymEquipmentTracker\obj\Debug\GymEquipmentTracker.csproj.GenerateResource.cache
+C:\Users\ASUS\source\repos\GymEquipmentTracker\GymEquipmentTracker\obj\Debug\GymEquipmentTracker.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\source\repos\GymEquipmentTracker\GymEquipmentTracker\obj\Debug\GymEquipmentTracker.exe
+C:\Users\ASUS\source\repos\GymEquipmentTracker\GymEquipmentTracker\obj\Debug\GymEquipmentTracker.pdb
+C:\Users\ASUS\source\repos\GymEquipmentTracker\GymEquipmentTracker\obj\Debug\GymEquipmentTracker.Login.resources
+C:\Users\ASUS\source\repos\GymEquipmentTracker\GymEquipmentTracker\obj\Debug\GymEquipmentTracker.Categories.resources
+C:\Users\ASUS\source\repos\GymEquipmentTracker\GymEquipmentTracker\obj\Debug\GymEquipmentTracker.Dashboard.resources
+C:\Users\ASUS\source\repos\GymEquipmentTracker\GymEquipmentTracker\obj\Debug\GymEquipmentTracker.Maintainance.resources
+C:\Users\ASUS\source\repos\GymEquipmentTracker\GymEquipmentTracker\obj\Debug\GymEquipmentTracker.Staff.resources
+C:\Users\ASUS\source\repos\GymEquipmentTracker\GymEquipmentTracker\obj\Debug\GymEquipmentTracker.Equipment_Management.resources
